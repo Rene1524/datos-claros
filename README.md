@@ -1,6 +1,6 @@
 # Datos Claros: inteligencia de datos para negocios pequeños
 
-Hackathon AWS · Equipo R882 · Vertical: Inteligencia de Datos
+Hackathon AWS · Participación individual · Vertical: Inteligencia de Datos
 
 ## Problema
 Los negocios pequeños pierden ventas porque no saben qué productos se venden más, qué se les está acabando ni qué temporada viene fuerte. Llevan todo en libretas o archivos sueltos, y cuando quieren revisar, ya es tarde.
@@ -21,5 +21,5 @@ Datos Claros reúne los datos de ventas, productos e inventario en un solo lugar
 - Productos por acabarse.
 - Recomendación de surtido antes de temporadas fuertes.
 
-## Equipo
-Equipo R882. Entrega registrada por Carlos René Paredes Luna.
+## Participante
+Carlos René Paredes Luna
